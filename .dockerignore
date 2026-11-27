@@ -1,0 +1,10 @@
+target/
+dist/
+.venv/
+.git/
+.superpowers/
+docs/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+*.whl

@@ -1,0 +1,22 @@
+[package]
+name = "fast_graph"
+# Single source of truth for the release version (pyproject reads it dynamically).
+version = "0.1.0"
+edition = "2021"
+description = "Fast integer-indexed graphs for Python, backed by Rust"
+license = "MIT"
+repository = "https://github.com/gauravshinde1729/fast-graph"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["abi3-py39"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
