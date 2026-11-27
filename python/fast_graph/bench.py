@@ -19,7 +19,7 @@ try:
     import rustworkx as rx
 except ImportError as exc:  # pragma: no cover
     raise SystemExit(
-        "The benchmark needs networkx and rustworkx: pip install \"fast-graph[bench]\""
+        "The benchmark needs networkx and rustworkx: pip install \"graphrs[bench]\""
     ) from exc
 
 from fast_graph import Graph

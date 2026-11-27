@@ -1,10 +1,12 @@
-# fast-graph
+# graphrs
 
 Fast integer-indexed graphs for Python with a Rust core (PyO3 + maturin). Nodes are `0..n_nodes-1`; graphs can be directed or undirected.
 
 ```bash
-pip install fast-graph
+pip install graphrs
 ```
+
+The package installs as `graphrs` and is imported as `fast_graph`.
 
 Pre-built wheels: Windows x64, Linux x86_64/aarch64, macOS Intel/Apple Silicon, CPython 3.10+. No Rust needed to install.
 
@@ -33,7 +35,7 @@ Errors: `ValueError` for bad arguments (e.g. `Graph(-1)`), `IndexError` for node
 ## Benchmark against networkx on your machine
 
 ```bash
-pip install "fast-graph[bench]"        # also installs networkx and rustworkx
+pip install "graphrs[bench]"        # also installs networkx and rustworkx
 python -m fast_graph.bench             # 100k nodes, 500k edges, median of 5 runs
 python -m fast_graph.bench --nodes 200000 --edges 1000000 --repeats 3
 ```

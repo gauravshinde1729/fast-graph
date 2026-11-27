@@ -3,7 +3,7 @@ requires = ["maturin>=1.9,<2.0"]
 build-backend = "maturin"
 
 [project]
-name = "fast-graph"
+name = "graphrs"
 dynamic = ["version"]
 description = "Fast integer-indexed graphs for Python, backed by Rust (PyO3)"
 readme = "README.md"

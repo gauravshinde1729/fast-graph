@@ -7,7 +7,7 @@ from typing import Any, Dict, Hashable, Iterable, Tuple
 from fast_graph import _core
 
 try:
-    __version__ = _version("fast_graph")
+    __version__ = _version("graphrs")
 except PackageNotFoundError:  # pragma: no cover
     __version__ = "0.0.0"
 
