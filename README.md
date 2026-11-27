@@ -6,7 +6,7 @@ Fast integer-indexed graphs for Python with a Rust core (PyO3 + maturin). Nodes 
 pip install fast-graph
 ```
 
-Pre-built wheels: Windows x64, Linux x86_64/aarch64, macOS Intel/Apple Silicon, CPython 3.9+. No Rust needed to install.
+Pre-built wheels: Windows x64, Linux x86_64/aarch64, macOS Intel/Apple Silicon, CPython 3.10+. No Rust needed to install.
 
 ## Usage
 
